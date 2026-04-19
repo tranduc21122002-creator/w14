@@ -1,0 +1,7 @@
+text,label
+"I love this product",positive
+"This is amazing and useful",positive
+"Very good experience",positive
+"I hate this product",negative
+"This is terrible",negative
+"Very bad experience",negative
